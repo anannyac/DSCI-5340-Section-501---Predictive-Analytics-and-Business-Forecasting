@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-08-17T17:47:22Z",
+  "_captured_run_id": "r_bbfcde76a5e44a5f8449d38cf1f9eeec",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote energybill (44 rows, 2 columns).",
+    "NOTE: Wrote ebill3 (44 rows, 6 columns).",
+    "NOTE: PROC REG data=work.ebill3",
+    "NOTE: PROC ARIMA data=work.ebill3"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

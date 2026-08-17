@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_energybill_reg_arima",
+  "source_file": "Exam 2/Anannya_Chatterjee_11463884/Exam 2.sas",
+  "source_blob_sha": "bca59449038173bb5e5c8c883e7d834d29f7fb09",
+  "source_commit": "ebfd70680ce6795571cc979fa645ba2264a3c59b",
+  "notes": "Exercise 6.4c-6.4d: inline energy-bill datalines, quarterly-dummy PROC REG with Durbin-Watson, then PROC ARIMA with transfer-function inputs and a 4-period forecast. Dropped the PROC GPLOT calls (no text output). Fixed the source's CROSSCOR= typo to the documented CROSSCORR= option name (SAS 9.4 ARIMA docs do not recognize CROSSCOR=)."
+}

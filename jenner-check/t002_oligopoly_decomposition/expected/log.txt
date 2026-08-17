@@ -1,0 +1,131 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA OLsalesdata
+
+NOTE: Processing inline DATALINES (16 lines)
+
+NOTE: Read 16 rows from DATALINES.
+NOTE: Wrote OLsalesdata (16 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=OLSalesData
+
+NOTE: PROC PRINT completed: 16 observations printed, 1 variables
+NOTE: DATA SalesData_MovingAverage
+
+
+NOTE: Read 16 rows from OLSalesData.
+NOTE: Wrote SalesData_MovingAverage (16 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=SalesData_MovingAverage
+
+NOTE: PROC PRINT completed: 16 observations printed, 7 variables
+NOTE: DATA SalesData_MovingAverage
+
+
+NOTE: Read 16 rows from SalesData_MovingAverage.
+NOTE: Wrote SalesData_MovingAverage (14 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=SalesData_MovingAverage
+
+NOTE: PROC PRINT completed: 14 observations printed, 1 variables
+NOTE: DATA SalesData_SeasonalIndex
+
+
+NOTE: Read 14 rows from SalesData_MovingAverage.
+NOTE: Read 14 rows from OLSalesData.
+NOTE: Wrote SalesData_SeasonalIndex (14 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=SalesData_SeasonalIndex
+
+NOTE: PROC PRINT completed: 14 observations printed, 3 variables
+NOTE: DATA SalesData_SeasonalIndex
+
+
+NOTE: Read 14 rows from SalesData_SeasonalIndex.
+NOTE: Wrote SalesData_SeasonalIndex (1 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=SalesData_SeasonalIndex
+
+NOTE: PROC PRINT completed: 1 observations printed, 5 variables
+NOTE: DATA DeseasonalizedData
+
+
+NOTE: Read 16 rows from OLSalesData.
+NOTE: Wrote DeseasonalizedData (16 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=DeseasonalizedData
+
+NOTE: PROC PRINT completed: 16 observations printed, 4 variables
+NOTE: PROC REG data=DeseasonalizedData
+
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: ODS plot written: reg_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: reg_residual_histogram_panel.spec.json
+NOTE: ODS plot written: reg_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: reg_qq_plot.spec.json
+NOTE: ODS plot written: reg_cooksd.spec.json
+NOTE: ODS plot written: reg_fitplot.spec.json
+NOTE: PROC REG ODS Graphics generated.
+NOTE: Output dataset tempfile written.
+NOTE: PROC PRINT data=tempfile
+
+NOTE: PROC PRINT completed: 16 observations printed, 5 variables
+NOTE: DATA Cyclical
+
+
+NOTE: Read 16 rows from tempfile.
+NOTE: Wrote Cyclical (16 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA Cyclical
+
+
+NOTE: Read 16 rows from Cyclical.
+NOTE: Wrote Cyclical (15 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=Cyclical
+
+NOTE: PROC PRINT completed: 15 observations printed, 1 variables
+NOTE: DATA Decomposition
+
+
+NOTE: Read 16 rows from tempfile.
+NOTE: Read 15 rows from Cyclical.
+NOTE: Wrote Decomposition (15 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=Decomposition
+
+NOTE: PROC PRINT completed: 15 observations printed, 7 variables
+NOTE: PROC REG data=DeseasonalizedData
+
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: ODS plot written: reg_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: reg_residual_histogram_panel.spec.json
+NOTE: ODS plot written: reg_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: reg_qq_plot.spec.json
+NOTE: ODS plot written: reg_cooksd.spec.json
+NOTE: ODS plot written: reg_fitplot.spec.json
+NOTE: PROC REG ODS Graphics generated.
+NOTE: PROC FORECAST data=DeseasonalizedData
+
+NOTE: Using Python for FORECAST estimation
+NOTE: Output dataset created with 4 observations.
+NOTE: PROC PRINT data=prediction
+
+NOTE: PROC PRINT completed: 4 observations printed, 2 variables

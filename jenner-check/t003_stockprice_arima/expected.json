@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-17T17:47:22Z",
+  "_captured_run_id": "r_950e664dbaf14a269c85a36130c1a4e5",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote stockprice (369 rows, 3 columns).",
+    "NOTE: PROC ARIMA data=work.stockprice",
+    "NOTE: PROC ARIMA completed. 2 model(s) estimated."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_uniform_random",
+  "source_file": "Exam 2/Anannya_Chatterjee_11463884/Exam 2.sas",
+  "source_blob_sha": "bca59449038173bb5e5c8c883e7d834d29f7fb09",
+  "source_commit": "ebfd70680ce6795571cc979fa645ba2264a3c59b",
+  "notes": "Question 1: RAND('Uniform') with CALL STREAMINIT(123) generating decimal and integer-bucketed draws, then PROC UNIVARIATE with histograms and PROC FREQ with a chi-square test. Copied verbatim -- fully self-contained and seeded, so results are deterministic."
+}

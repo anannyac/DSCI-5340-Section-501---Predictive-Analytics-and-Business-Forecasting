@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_stockprice_arima",
+  "source_file": "Exam 2/Anannya_Chatterjee_11463884/Exam 2.sas",
+  "source_blob_sha": "bca59449038173bb5e5c8c883e7d834d29f7fb09",
+  "source_commit": "ebfd70680ce6795571cc979fa645ba2264a3c59b",
+  "notes": "Question 5: inline stock-price series with DIF1() differencing, PROC ARIMA identifying both the level and first-differenced series with the ADF stationarity test. Dropped the PROC GPLOT call and the script's second ARIMA IDENTIFY line, whose trailing comment (/*...for checking stationarity/) is itself unclosed in the source and swallows the next several lines as SAS comment text -- a bug in the student's own file, not something to encode as expected behavior."
+}

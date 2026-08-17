@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-08-17T17:47:22Z",
+  "_captured_run_id": "r_70d3b6f0cbbc4e3eac48fe41208b0b6f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote OLsalesdata (16 rows, 1 columns).",
+    "NOTE: PROC PRINT data=OLSalesData",
+    "NOTE: PROC REG data=DeseasonalizedData",
+    "NOTE: PROC FORECAST data=DeseasonalizedData"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
