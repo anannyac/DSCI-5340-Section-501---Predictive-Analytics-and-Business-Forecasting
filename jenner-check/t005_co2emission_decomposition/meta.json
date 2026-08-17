@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_co2emission_decomposition",
+  "source_file": "Project/CH7Mult.Decomposition-Project.sas",
+  "source_blob_sha": "d9b1a030b2e64842dab729d61a9379eaeff3e9f6",
+  "source_commit": "ebfd70680ce6795571cc979fa645ba2264a3c59b",
+  "notes": "Full multiplicative decomposition (12-period/monthly seasonality version) on inline CO2-emission datalines: moving average via ARRAY/LAG, seasonal index, deseasonalized series, PROC REG trend, cyclical component via a second ARRAY/LAG pass, irregular component, and a 12-period PROC FORECAST. Copied verbatim -- ran and produced meaningful output with no edits."
+}

@@ -1,0 +1,175 @@
+                                                The UNIVARIATE Procedure
+                                                      Variable:  u
+
+                                                        Moments
+
+N                                 48    Sum Weights                       48
+Mean                        0.460421    Sum Observations           22.100200
+Std Deviation               0.279736    Variance                    0.078252
+Skewness                    0.001679    Kurtosis                   -1.198214
+Uncorrected SS             13.853245    Corrected SS                3.677853
+Coeff Variation            60.756575    Std Error Mean              0.040376
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      0.460421  Std Deviation  0.279736
+Median    0.391673  Variance       0.078252
+Mode             .  Range          0.932015
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.019285
+1%          0.019285
+5%          0.047243
+10%         0.056057
+25% Q1      0.234307
+50% Median  0.391673
+75% Q3      0.701501
+90%         0.808640
+95%         0.908767
+99%         0.951300
+100% Max    0.951300
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+0.019285         1  0.808640        17
+0.032461        26  0.867623        42
+0.047243        47  0.908767        38
+0.055153        23  0.920676         8
+0.056057        22  0.951300        40
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  11.40322    Pr > |t|    <.0001
+                                    Sign           M        24    Pr >= |M|   <.0001
+                                    Signed Rank    S       588    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                      Variable:  x
+
+                                                        Moments
+
+N                                 48    Sum Weights                       48
+Mean                       -0.079158    Sum Observations           -3.799600
+Std Deviation               0.559472    Variance                    0.313009
+Skewness                    0.001679    Kurtosis                   -1.198214
+Uncorrected SS             15.012182    Corrected SS               14.711412
+Coeff Variation          -706.775657    Std Error Mean              0.080753
+
+         Basic Statistical Measures         
+
+Location             Variability            
+--------  ---------  -------------  --------
+Mean      -0.079158  Std Deviation  0.559472
+Median    -0.216654  Variance       0.313009
+Mode              .  Range          1.864029
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      -0.961430
+1%          -0.961430
+5%          -0.905514
+10%         -0.887886
+25% Q1      -0.531386
+50% Median  -0.216654
+75% Q3       0.403003
+90%          0.617280
+95%          0.817534
+99%          0.902599
+100% Max     0.902599
+
+         Extreme Observations          
+
+      Lowest              Highest
+    Value       Obs     Value       Obs
+---------  --------  --------  --------
+-0.961430         1  0.617280        17
+-0.935077        26  0.735247        42
+-0.905514        47  0.817534        38
+-0.889693        23  0.841352         8
+-0.887886        22  0.902599        40
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  -0.98025    Pr > |t|    0.3320
+                                    Sign           M        -1    Pr >= |M|   0.8854
+                                    Signed Rank    S       -99    Pr >= |S|   0.3150
+
+                                                   The FREQ Procedure
+
+                                Cumulative    Cumulative
+k     Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------
+1             8     16.67            8        16.67
+2             3      6.25           11        22.92
+3             3      6.25           14        29.17
+4            11     22.92           25        52.08
+6             5     10.42           30        62.50
+7             6     12.50           36        75.00
+8             6     12.50           42        87.50
+9             3      6.25           45        93.75
+10            3      6.25           48       100.00
+
+Chi-Square Test
+for Equal Proportions
+
+Chi-Square                          11.6250
+DF                                        8
+Pr > ChiSq                           0.1687
+
+                                Cumulative    Cumulative
+n     Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------
+0             8     16.67            8        16.67
+1             1      2.08            9        18.75
+2             4      8.33           13        27.08
+3             6     12.50           19        39.58
+4             6     12.50           25        52.08
+5             2      4.17           27        56.25
+6             6     12.50           33        68.75
+7             5     10.42           38        79.17
+8             6     12.50           44        91.67
+9             2      4.17           46        95.83
+10            2      4.17           48       100.00
+
+Chi-Square Test
+for Equal Proportions
+
+Chi-Square                          12.0417
+DF                                       10
+Pr > ChiSq                           0.2823
+
+WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+                                Cumulative    Cumulative
+m     Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------
+5             9     18.75            9        18.75
+6             8     16.67           17        35.42
+7             8     16.67           25        52.08
+8             8     16.67           33        68.75
+9            11     22.92           44        91.67
+10            4      8.33           48       100.00
+
+Chi-Square Test
+for Equal Proportions
+
+Chi-Square                           3.2500
+DF                                        5
+Pr > ChiSq                           0.6615

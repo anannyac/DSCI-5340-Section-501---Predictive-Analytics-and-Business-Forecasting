@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_oligopoly_decomposition",
+  "source_file": "Exam 2/Anannya_Chatterjee_11463884/Exam 2.sas",
+  "source_blob_sha": "bca59449038173bb5e5c8c883e7d834d29f7fb09",
+  "source_commit": "ebfd70680ce6795571cc979fa645ba2264a3c59b",
+  "notes": "Question 3 / Exercise 7.2: the full 9-step manual multiplicative decomposition (moving average, seasonal index via LAG/ARRAY, deseasonalize, trend via PROC REG, cyclical component, irregular component, PROC FORECAST). Fixed one line: the source compares numeric CenteredMV to the character literal \".\" instead of the numeric missing value (=.), which left every downstream seasonal effect and PROC REG missing/crashing; switched to the numeric missing test the surrounding logic clearly intends."
+}

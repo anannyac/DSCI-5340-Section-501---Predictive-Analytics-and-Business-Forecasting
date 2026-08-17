@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-17T17:47:22Z",
+  "_captured_run_id": "r_b5b06d11b91a4e278fe95f4a88aa6ecf",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote CO2Emission (127 rows, 1 columns).",
+    "NOTE: PROC REG data=Deseasonalizeddata",
+    "NOTE: PROC FORECAST data=DeseasonalizedData"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

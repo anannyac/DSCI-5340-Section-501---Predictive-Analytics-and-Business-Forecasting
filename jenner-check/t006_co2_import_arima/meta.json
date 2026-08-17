@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_co2_import_arima",
+  "source_file": "Project/CO2_old.sas",
+  "source_blob_sha": "3776cd18a92dc08249aa7d463d0f40ca436a05ab",
+  "source_commit": "ebfd70680ce6795571cc979fa645ba2264a3c59b",
+  "notes": "PROC IMPORT of a local CSV -> PROC SORT -> PROC TIMESERIES -> PROC ARIMA (identify differenced CO2, ML estimate, 12-period forecast with outlier detection). Source read a hardcoded absolute path (/home/u49607241/Assignment_Tejdeep/GLB.Ts+dSST.csv); substituted a 48-row inline-datalines copy of the repo's own Project/GLB.Ts+dSST.csv (same Date/CO2 columns) since the runner uploads only script text, not sibling data files. Sort/timeseries/arima logic is otherwise unchanged."
+}

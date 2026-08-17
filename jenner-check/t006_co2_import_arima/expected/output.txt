@@ -1,0 +1,78 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: WORK.IMPORT3
+Observations:  48
+Variables:     2
+
+Variables (in alphabetical order):
+
+  #  Variable  Type    Len  Format     Label
+---  --------  ----  -----  ---------  -----
+  1  CO2        Num      8             
+  2  Date       Num      8  MMDDYY10.  
+
+-------------------------------------------------------------------------------
+
+The ARIMA Procedure
+
+Name of Variable = CO2
+
+Number of Observations    48
+
+Descriptive Statistics
+
+  Mean                -0.2442
+  Std Dev              0.1064
+  Minimum             -0.4400
+  Maximum              0.0100
+
+Autocorrelations
+
+  Lag    Correlation    Std Error
+  ---    -----------    ---------
+  Lag   1     0.348068     0.144338
+  Lag   2     0.025557     0.160877
+  Lag   3    -0.133584     0.160961
+  Lag   4    -0.036111     0.163255
+  Lag   5     0.004993     0.163421
+  Lag   6    -0.033121     0.163424
+  Lag   7    -0.233962     0.163564
+  Lag   8    -0.034549     0.170393
+  Lag   9    -0.105290     0.170539
+  Lag  10    -0.070188     0.171888
+  Lag  11     0.007006     0.172484
+  Lag  12     0.037328     0.172490
+  Lag  13     0.019948     0.172658
+  Lag  14     0.095089     0.172706
+  Lag  15    -0.138708     0.173794
+  Lag  16    -0.190565     0.176085
+  Lag  17    -0.215421     0.180330
+  Lag  18    -0.122164     0.185614
+  Lag  19    -0.004851     0.187282
+  Lag  20     0.018575     0.187284
+  Lag  21    -0.092204     0.187323
+  Lag  22    -0.064656     0.188266
+  Lag  23    -0.024869     0.188728
+
+Model: ARIMA([1, 2],1,1)
+
+Parameter Estimates:
+Parameter      Estimate      Std Error     t Value       Pr > |t|
+-----------    ----------    ----------    ----------    ----------
+ar1                0.4235        0.1486          2.85        0.0066
+ar2               -0.0623        0.1586         -0.39        0.6964
+ma1               -0.9967        0.0654        -15.24        0.0000
+
+Fit Statistics:
+  AIC: -73.1232
+  BIC: -65.7226
+  Variance Estimate: 0.010421
+
+Outlier Detection:
+  Index     Type     Value        Residual     Z-Score
+  -----     ----     ----------   ----------   --------
+     12     AO          -0.0300       0.3129     3.0014
+      0     AO          -0.2300      -0.2300     2.1147
+

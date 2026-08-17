@@ -1,0 +1,129 @@
+NOTE: Option OBS changed to 200.
+NOTE: Option TITLE changed to Time Series Analysis.
+NOTE: DATA CO2Emission
+
+NOTE: Processing inline DATALINES (127 lines)
+
+NOTE: Read 127 rows from DATALINES.
+NOTE: Wrote CO2Emission (127 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=CO2Emission
+
+NOTE: PROC PRINT completed: 100 observations printed, 1 variables
+NOTE: DATA CO2Emission_MovingAverage
+
+
+NOTE: Read 100 rows from CO2Emission.
+NOTE: Wrote CO2Emission_MovingAverage (100 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=CO2Emission_MovingAverage
+
+NOTE: PROC PRINT completed: 100 observations printed, 15 variables
+NOTE: DATA CO2Emission_MovingAverage
+
+
+NOTE: Read 100 rows from CO2Emission_MovingAverage.
+NOTE: Wrote CO2Emission_MovingAverage (88 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA CO2Emission_SeasonalIndex
+
+
+NOTE: Read 88 rows from CO2Emission_MovingAverage.
+NOTE: Read 88 rows from CO2Emission.
+NOTE: Wrote CO2Emission_SeasonalIndex (88 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=CO2Emission_SeasonalIndex
+
+NOTE: PROC PRINT completed: 88 observations printed, 3 variables
+NOTE: DATA CO2Emission_SeasonalIndex
+
+
+NOTE: Read 88 rows from CO2Emission_SeasonalIndex.
+NOTE: Wrote CO2Emission_SeasonalIndex (1 rows, 13 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=CO2Emission_SeasonalIndex
+
+NOTE: PROC PRINT completed: 1 observations printed, 13 variables
+NOTE: DATA DeseasonalizedData
+
+
+NOTE: Read 100 rows from CO2Emission.
+NOTE: Wrote DeseasonalizedData (100 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=DeseasonalizedData
+
+NOTE: PROC PRINT completed: 100 observations printed, 4 variables
+NOTE: PROC REG data=DeseasonalizedData
+
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: ODS plot written: reg_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: reg_residual_histogram_panel.spec.json
+NOTE: ODS plot written: reg_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: reg_qq_plot.spec.json
+NOTE: ODS plot written: reg_cooksd.spec.json
+NOTE: ODS plot written: reg_fitplot.spec.json
+NOTE: PROC REG ODS Graphics generated.
+NOTE: Output dataset tempfile written.
+NOTE: PROC PRINT data=tempfile
+
+NOTE: PROC PRINT completed: 100 observations printed, 5 variables
+NOTE: DATA Cyclical
+
+
+NOTE: Read 100 rows from tempfile.
+NOTE: Wrote Cyclical (100 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA Cyclical
+
+
+NOTE: Read 100 rows from Cyclical.
+NOTE: Wrote Cyclical (99 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=Cyclical
+
+NOTE: PROC PRINT completed: 99 observations printed, 1 variables
+NOTE: DATA Decomposition
+
+
+NOTE: Read 100 rows from tempfile.
+NOTE: Read 99 rows from Cyclical.
+NOTE: Wrote Decomposition (99 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=Decomposition
+
+NOTE: PROC PRINT completed: 99 observations printed, 7 variables
+NOTE: PROC REG data=Deseasonalizeddata
+
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: ODS plot written: reg_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: reg_residual_histogram_panel.spec.json
+NOTE: ODS plot written: reg_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: reg_qq_plot.spec.json
+NOTE: ODS plot written: reg_cooksd.spec.json
+NOTE: ODS plot written: reg_fitplot.spec.json
+NOTE: PROC REG ODS Graphics generated.
+NOTE: PROC FORECAST data=DeseasonalizedData
+
+NOTE: Using Python for FORECAST estimation
+NOTE: Output dataset created with 12 observations.
+NOTE: PROC PRINT data=prediction
+
+NOTE: PROC PRINT completed: 12 observations printed, 2 variables

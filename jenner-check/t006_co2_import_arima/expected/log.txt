@@ -1,0 +1,35 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA WORK.IMPORT3
+
+NOTE: Processing inline DATALINES (48 lines)
+
+NOTE: Read 48 rows from DATALINES.
+NOTE: Wrote WORK.IMPORT3 (48 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=WORK.IMPORT3
+
+NOTE: PROC CONTENTS completed: 48 observations, 2 variables
+NOTE: PROC SORT data=WORK.IMPORT3
+
+NOTE: Read 48 rows from WORK.IMPORT3.
+NOTE: Wrote Work.preProcessedData (48 rows, 2 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC TIMESERIES data=Work.preProcessedData
+
+NOTE: Using Python statsmodels version 0.14.6
+NOTE: Variable: CO2
+NOTE: Number of Observations: 48
+NOTE: Seasonality: 12
+NOTE: Decomposition Mode: additive
+NOTE: ODS plot written: timeseries_series.spec.json
+NOTE: ODS plot written: timeseries_acf.spec.json
+NOTE: Processed 48 rows.
+NOTE: PROC ARIMA data=Work.preProcessedData
+
+NOTE: Using Python statsmodels version 0.14.6
+NOTE: ODS plot written: arima_acf.spec.json
+NOTE: ODS plot written: arima_forecast.spec.json
+NOTE: ODS plot written: arima_diagnostics.spec.json
+NOTE: PROC ARIMA completed. 1 model(s) estimated.

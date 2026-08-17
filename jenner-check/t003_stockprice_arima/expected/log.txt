@@ -1,0 +1,20 @@
+NOTE: Option OBS changed to 500.
+NOTE: DATA stockprice
+
+NOTE: Processing inline DATALINES (369 lines)
+
+NOTE: Read 369 rows from DATALINES.
+NOTE: Wrote stockprice (369 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=work.stockprice
+
+NOTE: PROC PRINT completed: 100 observations printed, 3 variables
+NOTE: PROC ARIMA data=work.stockprice
+
+NOTE: Using Python statsmodels version 0.14.6
+NOTE: Using Python statsmodels version 0.14.6
+NOTE: ODS plot written: arima_acf.spec.json
+NOTE: ODS plot written: arima_diagnostics.spec.json
+NOTE: PROC ARIMA completed. 2 model(s) estimated.
